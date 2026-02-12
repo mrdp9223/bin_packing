@@ -1,0 +1,12 @@
+# Generated artifacts
+outputs/
+generated/
+
+# Python env/cache
+.venv/
+__pycache__/
+*.pyc
+
+# Array artifacts
+*.npy
+*.npz
